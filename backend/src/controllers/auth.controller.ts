@@ -75,8 +75,8 @@ export const signin = asyncHandler(async (req, res) => {
 
   return res
     .status(200)
-    .cookie(accessToken, options)
-    .cookie(refreshToken, options)
+    .cookie("accessToken", accessToken, options)
+    .cookie("refreshToken", refreshToken, options)
     .json(new ApiResponse(200, "SignIn Successfull", user));
 });
 
@@ -102,7 +102,11 @@ export const signout = asyncHandler(async (req, res) => {
     .status(200)
     .clearCookie("accessToken", options)
     .clearCookie("refreshToken", options)
-    .json(
-      new ApiResponse(200, "Signout Successfully", {})
-    );
+    .json(new ApiResponse(200, "Signout Successfully", {}));
+});
+
+export const check = asyncHandler(async (req, res) => {
+  return res
+    .status(200)
+    .json(new ApiResponse(200, "User Authenticated", req.user));
 });
