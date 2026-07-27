@@ -3,6 +3,7 @@ import { ApiResponse } from "../utils/ApiResponse.js";
 import { asyncHandler } from "../utils/asyncHandler.js";
 
 import { User } from "../models/user.model.js";
+import { Wallet } from "../models/wallet.model.js";
 
 export const getRefreshAccessToken = async (userId: string) => {
   try {
@@ -47,6 +48,11 @@ export const signup = asyncHandler(async (req, res) => {
   );
   if (!createdUser)
     throw new ApiError(500, "Something went wrong while registring user");
+
+  await Wallet.create({
+    userId: user._id,
+    balance: 1 + Math.random() * 10000,
+  });
 
   return res
     .status(200)

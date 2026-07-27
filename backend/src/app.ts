@@ -16,7 +16,9 @@ app.use(express.static("public"));
 app.use(cookieParser());
 
 import authRoute from "./routes/auth.route.js";
+import walletRoute from "./routes/wallet.routes.js";
 
 app.use("/api/v1/auth", authRoute);
+app.use("/api/v1/wallet", walletRoute);
 
 export { app };
