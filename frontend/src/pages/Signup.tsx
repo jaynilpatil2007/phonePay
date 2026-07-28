@@ -56,7 +56,7 @@ export default function Signup() {
                 value={formData.username}
                 onChange={(e) => setFormData({...formData, username: e.target.value })}
                 placeholder="adam123"
-                className="w-full rounded-xl border border-zinc-200 bg-[#212121] px-4 py-3 outline-none transition focus:border-black"
+                className="text-white w-full rounded-xl border border-zinc-200 bg-[#212121] px-4 py-3 outline-none transition focus:border-black"
               />
             </div>
 
@@ -70,7 +70,7 @@ export default function Signup() {
                 value={formData.email}
                 onChange={(e) => setFormData({...formData, email: e.target.value })}
                 placeholder="adam123@gmail.com"
-                className="w-full rounded-xl border border-zinc-200 bg-[#212121] px-4 py-3 outline-none transition focus:border-black"
+                className="text-white w-full rounded-xl border border-zinc-200 bg-[#212121] px-4 py-3 outline-none transition focus:border-black"
               />
             </div>
 
@@ -84,7 +84,7 @@ export default function Signup() {
                 value={formData.password}
                 onChange={(e) => setFormData({...formData, password: e.target.value })}
                 placeholder="••••••••"
-                className="w-full rounded-xl border border-zinc-200 bg-[#212121] px-4 py-3 outline-none transition focus:border-black"
+                className="text-white w-full rounded-xl border border-zinc-200 bg-[#212121] px-4 py-3 outline-none transition focus:border-black"
               />
             </div>
 
