@@ -71,11 +71,11 @@ PhonePe-Clone
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/yourusername/phonepe-clone.git
+git clone https://github.com/yourusername/phonepay.git
 ```
 
 ```bash
-cd phonepe-clone
+cd phonepay
 ```
 
 ---
@@ -142,23 +142,6 @@ npm run dev
 
 ---
 
-### Dashboard
-
-> Add screenshot here
-
----
-
-### Send Money
-
-> Add screenshot here
-
----
-
-### Transaction History
-
-> Add screenshot here
-
----
 
 ## 🔒 Authentication Flow
 
@@ -260,7 +243,6 @@ It helps others discover the project and motivates future improvements.
 **Jaynil Patil**
 
 * GitHub: https://github.com/jaynilpatil2007
-* LinkedIn: *(Add your LinkedIn profile)*
 
 ---
 
